@@ -17,6 +17,7 @@ from main import CHAT_MODEL, PROVIDER, _http_status, get_retriever, rag_answer  
 
 st.set_page_config(page_title="Chatbot RAG — IA générative")
 st.title("Chatbot RAG sur l'IA générative")
+st.caption("Des réponses fondées sur le corpus, avec leurs sources à vérifier.")
 st.caption(f"Corpus : 12 pages Wikipédia en français · modèle : {CHAT_MODEL} ({PROVIDER})")
 
 

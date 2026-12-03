@@ -3,6 +3,13 @@
 Chatbot qui répond à des questions sur l'IA générative à partir de 12 pages Wikipédia en français
 (LangChain, Chroma, Mistral AI, Streamlit).
 
+## Accès
+
+- Application : https://bassaget-tp-rag-ia-generative.streamlit.app/
+- Code : https://github.com/Bassaget/tp-rag-ia-generative
+
+Déployé avec Python 3.12. La clé Mistral est configurée dans les secrets privés de Streamlit.
+
 ## Fichiers
 
 | Fichier | Rôle |
