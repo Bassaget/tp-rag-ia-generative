@@ -1,0 +1,16 @@
+# Secrets : clés API (ne jamais les publier)
+.env
+.streamlit/secrets.toml
+
+# Données recalculables : base vectorielle (propre au modèle d'embeddings) et copie locale des pages
+chroma_db_*/
+wiki_cache/
+
+# Environnement virtuel (spécifique à chaque machine, se recrée avec requirements.txt)
+.venv/
+
+# Fichiers compilés Python
+__pycache__/
+*.pyc
+
+.DS_Store
